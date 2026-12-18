@@ -1,0 +1,75 @@
+{
+  "name": "SK-FLASH-V1",
+  "version": "1.0",
+  "creator": "Dimas Putra Amansyah",
+  "developed": "September 2026",
+  "origin": "Indonesia (curated & processed by Dimas Putra Amansyah; upstream sources listed in README)",
+  "total_rows": 255709,
+  "format": {
+    "response": "unified <think>...</think>\n\nfinal_answer",
+    "think_rows": 227687,
+    "direct_rows": 28022
+  },
+  "schema": [
+    "id",
+    "source",
+    "domain",
+    "system",
+    "prompt",
+    "response",
+    "category",
+    "source_detail"
+  ],
+  "shards": 72,
+  "sampling": "uniform reservoir sampling, evenly spread shard/row-group selection, global exact dedup",
+  "identity_policy": "All AI model identities in the text were neutralized and re-attributed to SK-FLASH-V1 (developer: Dimas Putra Amansyah, September 2026). Upstream dataset attribution is retained in the source/category columns and README.",
+  "composition_rows": {
+    "ifm-math-dialogue": 20000,
+    "ifm-math-rewrite": 8000,
+    "ifm-math-qwen": 12000,
+    "ifm-math-socratic": 5000,
+    "r1-sft-v0": 30000,
+    "magpie-v2": 45000,
+    "numina-a": 15089,
+    "numina-b": 15149,
+    "dolphin-deepseek": 18000,
+    "dolphin-flash": 17000,
+    "ifm-code-v1": 7822,
+    "ifm-code-v0": 8419,
+    "ifm-code-hard": 5082,
+    "ifm-code-io": 224,
+    "ifm-code-nothink": 5000,
+    "opencode-a": 30000,
+    "opencode-b": 13924
+  },
+  "upstream_sources": [
+    {
+      "id": "IFM/Math-Reasoning",
+      "license": "apache-2.0"
+    },
+    {
+      "id": "ServiceNow-AI/R1-Distill-SFT",
+      "license": "cc-by-nc-sa-4.0"
+    },
+    {
+      "id": "PrimeIntellect/NuminaMath-QwQ-CoT-5M",
+      "license": "mit"
+    },
+    {
+      "id": "Magpie-Align/Magpie-Reasoning-V2-250K-CoT-Deepseek-R1-Llama-70B",
+      "license": "llama3.3"
+    },
+    {
+      "id": "QuixiAI/dolphin-r1",
+      "license": "apache-2.0"
+    },
+    {
+      "id": "IFM/Code-Reasoning",
+      "license": "apache-2.0"
+    },
+    {
+      "id": "nvidia/OpenCodeReasoning",
+      "license": "cc-by-4.0"
+    }
+  ]
+}
